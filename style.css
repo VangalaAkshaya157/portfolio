@@ -1,0 +1,90 @@
+body{
+    background-color: #f9f9f9 ;
+    font-family: Arial, Helvetica, sans-serif; 
+    color: #333;margin: 0;
+
+}
+header{
+    background-color: #2c3e50;color: white;
+    display: flex;justify-content:space-between;padding: 15px; align-items:center;
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 7px;
+}
+.hero{
+background:url("https://picsum.photos/1200/400?travel") center/cover no-repeat;
+ color:white;
+ padding: 90px 45px;
+ text-align: center;
+}
+.container{
+display:flex; 
+ gap: 10px;
+ padding: 20px;
+ flex-wrap: wrap;
+justify-content:space-around; 
+}
+.cards{
+    border-radius: 10px;
+    background-color: white;
+    box-shadow: 0px 5px 11px black;
+    padding: 20px;
+    min-width: 250px;
+    transition: all 0.5s ease;
+}
+.cards:hover{
+    transform: translateY(15px);
+}
+.unique{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    box-shadow: 0px 5px 11px black;
+}
+.contact{
+    background: #f39c12; color: white; 
+    padding: 40px 20px; text-align: center;
+}
+.contact button{
+    background-color: #2c3e50;color: white;padding: 12px 20px;font-weight: bold;
+    font-size: 20px;border-radius: 10px;
+}
+.footer{
+    background-color: cadetblue;color: white;padding: 12px 20px;
+}
+.grid{
+    display: grid;grid-template-columns: 1fr 2fr;
+    gap: 20px;
+    padding: 20px; min-height: 70vh;
+}
+.sidework{
+    background-color: #f9f9f9;
+    box-shadow:0 5px 10px black;
+    border-radius: 10px;
+    padding: 20px
+}
+.sidework h2{
+    text-align: center;
+}
+.booking{
+    display:grid; place-items:center;
+    background-color:#f9f9f9;
+    box-shadow:0 5px 10px black;
+    border-radius: 10px;place-items:center;
+}
+.booking-form{
+    display: grid;
+     background-color:#f9f9f9;
+    gap:20px;width:100%;
+}
+.booking-form input,.booking-form textarea{
+    border-radius: 20px;
+    padding: 15px;
+    border:1px solid rgb(182, 153, 153);margin: 10px;
+}
+.booking-form button{
+    background-color: #2c3e50;color: white;
+    padding: 15px;border: radius 10px;font-size:20px;
+width:200px;display: block;margin:0 auto;margin-bottom:20px;
+}
